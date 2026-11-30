@@ -1,6 +1,5 @@
 # API
 
 ## Routes
-- GET /health
-
-Reponse attendue pour /health : HTTP 200.
+- GET /health : état du service (HTTP 200)
+- GET /abonnes : liste des abonnés de la salle de sport
